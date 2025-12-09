@@ -1,3 +1,5 @@
+//In this suite, we try to create the user by API and validate the record in UI
+
 import loginpage from "../pages/loginpage";
 
 describe('Create Employee and User via API', () => {

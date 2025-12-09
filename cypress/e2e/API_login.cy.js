@@ -1,4 +1,7 @@
-describe('template spec', () => {
+// In this suite, we will try to login and store access token
+//Also, we have tested the invalid credential
+
+describe('General Login', () => {
  
   it('should login successfully and return an access token', () => {
     cy.fixture('credential.json').then((mycredential) => {
@@ -15,6 +18,8 @@ describe('template spec', () => {
         }
       }).then((response) => {
         cy.log(response);
+
+        // validation 
         expect(response.status).to.eq(200);
         expect(response.body).to.have.property('accessToken');
  
@@ -41,6 +46,8 @@ describe('template spec', () => {
           expiresInMins: 30
         }
       }).then((response) => {
+
+        //validation
         expect(response.status).to.eq(400);
         expect(response.body.message).to.eq('Invalid credentials');
       });

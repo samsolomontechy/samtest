@@ -1,6 +1,8 @@
+//Normal Login and Validation
+
 import loginpage from "../pages/loginpage";
 
-describe('OrangeHRM Login Test', () => {
+describe('OrangeHRM Login', () => {
 
   it('Should login successfully and show dashboard', () => {
 

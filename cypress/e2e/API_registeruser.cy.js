@@ -1,3 +1,5 @@
+//In this suite, we try to register a user . Negative case also handled.
+
 describe('Add user API', () => {
   it('should create a user', () => {
 
@@ -39,6 +41,7 @@ describe('Add user API', () => {
       }
     }).then((response) => {
       cy.log(JSON.stringify(response.body));
+      
       //validating the status code
       expect(response.status).to.not.eq(201);
 

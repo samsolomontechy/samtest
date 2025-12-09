@@ -1,7 +1,9 @@
+//In this suite, we try to get loggedIn user detail and validate. Negative case also handled
+
 import token from '../fixtures/user.json';
 const mytoken = token.usertoken;
 
-describe('template spec', () => {
+describe('get userinfo', () => {
 
   it('should fetch user details for a valid access token', () => {
     cy.request({

@@ -1,6 +1,8 @@
+// role based access validation for admin and non-admin role
+
 import loginpage from "../pages/loginpage";
 
-describe('OrangeHRM Login Test', () => {
+describe('Role based access testing', () => {
 
   it('Admin user should see Admin & PIM menu', () => {
 

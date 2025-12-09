@@ -1,6 +1,8 @@
+// Validating the user table from user management
+
 import loginpage from "../pages/loginpage";
 
-describe('OrangeHRM Login Test', () => {
+describe('User Management Test', () => {
 
   it('Should login successfully and show dashboard', () => {
 
